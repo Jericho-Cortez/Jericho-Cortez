@@ -73,6 +73,17 @@ Je construis des infrastructures, j'automatise des processus et j'explore la sé
 
 ---
 
+## 🎓 Projets de cours publics
+
+| Projet | Ce que j’ai travaillé |
+|---------|------------------------|
+| [Cisco Packet Tracer](https://github.com/Jericho-Cortez/Cisco) | Adressage IPv4, routage entre deux sous-réseaux et tests de connectivité |
+| [Terraform](https://github.com/Jericho-Cortez/Terraform) | Cycle de vie de machines Debian dans un laboratoire VMware |
+| [OSINT](https://github.com/Jericho-Cortez/OSINT) | Analyse de l’exposition publique et restitution anonymisée |
+| [Palo Alto Networks](https://github.com/Jericho-Cortez/Palo-Alto) | Notes de formation sur l’architecture de la plateforme et le Zero Trust |
+
+---
+
 ## 🗂️ Autres repos notables
 
 | Repo | Description | Langage |
