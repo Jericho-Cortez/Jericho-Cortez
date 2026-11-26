@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>🎓 Bachelor IT – Administration Systèmes & Réseaux</b><br>
-  <i>La Plateforme_ · Marseille · 2e année</i>
+  <i>La Plateforme_ · Marseille · 3e année (B3)</i>
 </p>
 
 <p align="center">
